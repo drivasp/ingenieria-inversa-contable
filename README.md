@@ -13,12 +13,12 @@ Es un proyecto Maven sin librerías externas. La primera compilación necesita i
 ## Ejecutar el .jar
 
 ```
-java -jar dist/AplicacionContable.jar
+java -jar jar_corregido/AplicacionContable.jar
 ```
 
 ## Carpetas
 
 - `src`: código fuente corregido
-- `dist`: `.jar` corregido
+- `jar_corregido`: `.jar` corregido
 - `original`: `.jar` original y código recuperado con JD-GUI
 - `capturas`: capturas de pantalla del procedimiento
